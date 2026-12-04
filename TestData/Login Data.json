@@ -1,0 +1,19 @@
+{
+    "valid":[
+        {
+        "url":"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+        "Username": "Admin",
+        "Password": "admin123"
+}
+],
+"invalid":[{
+        "url":"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+        "Username": "abc",
+        "Password": "123"
+},{
+        "url":"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+        "Username": "def",
+        "Password": "p321"
+}
+]
+}

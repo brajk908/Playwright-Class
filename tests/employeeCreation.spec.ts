@@ -10,7 +10,7 @@ test.only("Employee creation",async({page})=>{
         let LoginPage=new Login(page)
     await LoginPage.loginMethod(testdata.url,testdata.Username,testdata.Password)
     }
-    await page.locator('//a[@class="oxd-main-menu-item active"]').click()
+    await page.locator('//a[@href="/web/index.php/pim/viewPimModule"]').click()
     await page.locator('//button[@class="oxd-button oxd-button--medium oxd-button--secondary"]').click()
 
     let employee =new AddEmp (page)
